@@ -1,12 +1,18 @@
 body {
-  background-image: url("https://static.vecteezy.com/system/resources/previews/001/401/677/non_2x/abstract-polygonal-shape-black-background-free-vector.jpg");
+  background-color: #ecfae5;
 }
 .card {
-  background-color: #f6f6f6;
+  background-color: #ddf6d2;
 }
 .card-header {
-  background-color: #a2d5c6;
+  background-color: #b0db9c;
 }
 .card-body {
-  background-color: #cfffe2;
+  background-color: #cae8bd;
+}
+.btn-dark {
+  background-color: #3e7b27;
+}
+.btn-outline-secondary:hover {
+  background-color: #a7d477;
 }
